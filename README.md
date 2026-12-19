@@ -263,13 +263,10 @@ Stop
   Stop
   # Program: 
   <img width="541" height="592" alt="Screenshot 2026-12-19 203958" src="https://github.com/user-attachments/assets/dadaf73f-5fc8-40fc-920a-73ae275e4d97" />
-  <img width="346" height="186" alt="Screenshot 2026-12-19 204005" src="https://github.com/user-attachments/assets/1d737174-f9ba-492a-8e23-055851a80470" />
+   <img width="346" height="186" alt="Screenshot 2026-12-19 204005" src="https://github.com/user-attachments/assets/1d737174-f9ba-492a-8e23-055851a80470" />
 
-
- 
   
-  
-  # Output:
+ # Output:
   <img width="392" height="329" alt="Screenshot 2026-12-19 204012" src="https://github.com/user-attachments/assets/34bfbec0-8317-469d-9f0a-a92bf10ac3e6" />
 
 # Result:
