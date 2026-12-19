@@ -56,7 +56,13 @@
 ### Step 11:
   Stop
 # Program:
+<img width="700" height="600" alt="Screenshot 2026-12-19 201336" src="https://github.com/user-attachments/assets/73fab217-826b-4550-ab9f-2e73ef298220" />
+<img width="614" height="632" alt="Screenshot 2026-12-19 201355" src="https://github.com/user-attachments/assets/f3af1177-e1e6-4f5e-ad78-12ce5e1e5d2b" />
+
+
 # Output:
+<img width="320" height="169" alt="Screenshot 2026-12-19 201411" src="https://github.com/user-attachments/assets/544de64a-de28-47d9-8c55-47b43bbde757" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +94,11 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+<img width="685" height="454" alt="Screenshot 2026-12-19 201722" src="https://github.com/user-attachments/assets/c64048a6-1e97-436e-aaa3-89dce213df31" />
+
 # Output:
+<img width="211" height="317" alt="Screenshot 2026-12-19 201732" src="https://github.com/user-attachments/assets/2af39f7a-3fd6-465a-b8de-4da8915d84f8" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,54 +141,20 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+<img width="562" height="615" alt="Screenshot 2026-12-19 201949" src="https://github.com/user-attachments/assets/ce0bf332-2c2a-48a6-9225-e83b116d375b" />
+<img width="576" height="247" alt="Screenshot 2026-12-19 202007" src="https://github.com/user-attachments/assets/86ac4da0-1140-4c65-966c-b3d80a802951" />
+
+
 # Output:
+<img width="293" height="77" alt="Screenshot 2026-12-19 202019" src="https://github.com/user-attachments/assets/5248160a-8e44-43d5-820b-9c210e031198" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
 # IAPR-2- Module 2 - FoC
-# Ex.No:9
-  Generate the C code to display the pattern below.  
- ``` 
- 12345  
- 2   4  
- 3   3  
- 4   2  
- 54321
- ```
-# Date : 
-# Aim:
- To build a C program that prints the required numeric pattern for a given value of n using nested loops.
-# Algorithm:
-### Step 1:
-  Start
-### Step 2: 
-  Include the standard input-output library: #include<stdio.h>.
-### Step 3: 
-  Declare variables i, j, n, and k.
-### Step 4: 
-  Read the value of n from the user.
-### Step 5: 
-  Set i = 1.
-### Step 6:  
-  Repeat the following steps until i > n:
-  
-  Step 6.1: For j from i to n, print j if i == 1 or j == i, otherwise print a space.
-  
-  Step 6.2: Set k = j - 2.
-  
-  Step 6.3: For j from 1 to i - 1, print k if i == n or j == i - 1, otherwise print a space.
-  
-  Step 6.4: Decrease k after each print.
-  
-  Step 6.5: Move to the next line.
-  
-### Step 7: 
-  Increase i and repeat Step 6.
-### Step 8:   
-  Stop
-# Program:
+
 # Output:
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
