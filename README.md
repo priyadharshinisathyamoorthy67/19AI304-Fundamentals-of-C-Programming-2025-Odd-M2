@@ -154,8 +154,61 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd-M2
 # IAPR-2- Module 2 - FoC
+# Ex.No:9
+Generate the C code to display the pattern below.  
+
+12345  
+2   4  
+3   3  
+4   2  
+54321
+# Date : 
+# Aim:
+To build a C program that prints the required numeric pattern for a given value of n using nested loops.
+
+# Algorithm:
+### Step 1:
+Start
+
+### Step 2:
+Include the standard input-output library: #include<stdio.h>.
+
+### Step 3:
+Declare variables i, j, n, and k.
+
+### Step 4:
+Read the value of n from the user.
+
+### Step 5:
+Set i = 1.
+
+### Step 6:
+Repeat the following steps until i > n:
+
+Step 6.1: For j from i to n, print j if i == 1 or j == i, otherwise print a space.
+
+Step 6.2: Set k = j - 2.
+
+Step 6.3: For j from 1 to i - 1, print k if i == n or j == i - 1, otherwise print a space.
+
+Step 6.4: Decrease k after each print.
+
+Step 6.5: Move to the next line.
+
+Step 7:
+Increase i and repeat Step 6.
+
+Step 8:
+Stop
+
+# Program:
+<img width="718" height="602" alt="Screenshot 2026-12-19 203656" src="https://github.com/user-attachments/assets/ef63bcb6-5293-4f76-a049-29638a6881af" />
+<img width="472" height="225" alt="Screenshot 2026-12-19 203712" src="https://github.com/user-attachments/assets/e689ebb3-fb20-447c-b146-17a5ce13daa1" />
+
 
 # Output:
+<img width="315" height="223" alt="Screenshot 2026-12-19 203727" src="https://github.com/user-attachments/assets/c16502bf-fac4-4439-8c93-13e8747ef9ff" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -208,6 +261,12 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+  # Program: 
+  <img width="541" height="592" alt="Screenshot 2026-12-19 203958" src="https://github.com/user-attachments/assets/5fbfc799-45f6-4e03-a930-7b8abd30923e" />
+  <img width="346" height="186" alt="Screenshot 2026-12-19 204005" src="https://github.com/user-attachments/assets/b1c5428c-2176-451d-a728-3ebf7ba65190" />
+  # Output:
+  <img width="392" height="329" alt="Screenshot 2026-12-19 204012" src="https://github.com/user-attachments/assets/34bfbec0-8317-469d-9f0a-a92bf10ac3e6" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
